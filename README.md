@@ -6,26 +6,33 @@
 
 ### Featured
 
-1. **[DeuceMate](https://github.com/EMRahman/DeuceMate)**: score on your wrist, log how each point ended to feed an AI coach in ChatGPT, Claude or Gemini, and see how your game is trending. [On the App Store](https://apps.apple.com/app/id6757105622).
-2. **[Somnus](https://github.com/EMRahman/Somnus)**: sleep debt, made visible. A native iOS app built on Apple Watch sleep data. [On the App Store](https://apps.apple.com/app/id6812648966).
-3. **[Farboard](https://github.com/EMRahman/Farboard)**: end-to-end encrypted chess with a friend, near or far. Companion: [ChessTracker](https://github.com/EMRahman/ChessTracker). Sibling: [Farpad](https://github.com/EMRahman/Farpad), a private, temporary pad for two with end-to-end encrypted chat, sketching and shared text. [Open it](https://farpad.ehsanr-web.workers.dev/).
-4. **[Side Quest](https://github.com/EMRahman/Games)**: a pocket arcade of twelve dependency-free browser games. [Play it](https://emrahman.github.io/Games/). Companion: [Team Side Quests](https://github.com/EMRahman/GameRooms) to play friends online with no accounts.
-5. **[11+ Vocab Vault](https://github.com/EMRahman/11PlusVocabVault)**: vocabulary practice for 8–11 year olds. Companion: [11+ Maths Vault](https://github.com/EMRahman/11PlusMathsVault).
-6. **[The Small Agent Stack](https://github.com/EMRahman/SmallAgentStack)**: a modular alternative to an all-in-one agent setup.
+- **[DeuceMate](https://github.com/EMRahman/DeuceMate)** — Score tennis on your wrist, log how each point ended to feed an AI coach in ChatGPT, Claude or Gemini, and track trends on iPhone. ([App Store](https://apps.apple.com/app/id6757105622))
+- **[Somnus](https://github.com/EMRahman/Somnus)** — Sleep debt, made visible. Native iOS app built on Apple Watch sleep data. ([App Store](https://apps.apple.com/app/id6812648966))
+
+### Web projects
+
+- **[Farboard](https://github.com/EMRahman/Farboard)** — End-to-end encrypted chess with a friend, near or far. ([Play](https://farboard.ehsanr-web.workers.dev/))
+  - **[Farpad](https://github.com/EMRahman/Farpad)** — Private, temporary pad for two with E2E encrypted chat, sketching and shared text. ([Open](https://farpad.ehsanr-web.workers.dev/))
+  - **[ChessTracker](https://github.com/EMRahman/ChessTracker)** — Mirrors an over-the-board game with legal moves, notation and material count. ([Open](https://emrahman.github.io/ChessTracker/))
+- **[Side Quest](https://github.com/EMRahman/Games)** — Pocket arcade of twelve dependency-free browser games. ([Play](https://emrahman.github.io/Games/))
+  - **[Team Side Quests](https://github.com/EMRahman/GameRooms)** — Play friends online with no accounts.
+- **[11+ Vocab Vault](https://github.com/EMRahman/11PlusVocabVault)** — Vocabulary practice for 8–11 year olds. ([Open](https://emrahman.github.io/11PlusVocabVault/))
+  - **[11+ Maths Vault](https://github.com/EMRahman/11PlusMathsVault)** — Verbal "Walk Mode" and written "Desk Mode" maths practice. ([Open](https://emrahman.github.io/11PlusMathsVault/))
+- **[The Small Agent Stack](https://github.com/EMRahman/SmallAgentStack)** — A modular alternative to an all-in-one agent setup. ([Read the guide](https://emrahman.github.io/SmallAgentStack/))
 
 ### Beta testing 🧪
 
-**[DeuceLeague](https://github.com/EMRahman/DeuceLeague)**: open-source club tennis league software. It has migrated to Cloudflare (one Worker and one D1 database per club, in place of a Docker and Postgres VPS), completed six simulations of a 150-member club, and reached beta testing.
+- **[DeuceLeague](https://github.com/EMRahman/DeuceLeague)** — Open-source club tennis league software. Migrated to Cloudflare (one Worker and one D1 database per club, replacing a Docker and Postgres VPS), tested across six 150-member club simulations, and now in beta. ([For coaches](https://emrahman.github.io/DeuceLeague/for-coaches.html))
 
 ### Herdr desktop mods
 
-The [Herdr desktop app](https://herdr.dev/) gives coding agents such as Claude Code, Codex, Antigravity (agy) and Pi a shared workspace. I check in on the same sessions with [Herdr on iPhone](https://herdr.dev/mobile/). I’ve retired the old Herdr TUI plugins.
+Mods for the [Herdr desktop app](https://herdr.dev/), which gives coding agents such as Claude Code, Codex, Antigravity (agy) and Pi a shared workspace (I check in on the same sessions with [Herdr on iPhone](https://herdr.dev/mobile/)). The old Herdr TUI plugins are retired.
 
-- **[Herdr Prompts](https://github.com/EMRahman/herdr-prompts)** keeps recurring prompts in the sidebar. Click one to paste it into the active pane for editing, or use Send to submit it immediately.
-- **[Herdr Context Monitor](https://github.com/EMRahman/herdr-context-monitor)** shows how full the context window is for each supported agent session, beneath the Agents list or in a floating window.
-- **[Herdr Usage Monitor](https://github.com/EMRahman/herdr-usage-monitor)** shows the remaining allowance for each supported AI subscription in the sidebar, with a detailed view of limits, reset times and credits.
-- **[Herdr Usage Queue](https://github.com/EMRahman/herdr-usage-queue)** queues coding-agent jobs and uses Usage Monitor’s allowance data to launch approved jobs when a subscription has room.
+- **[Herdr Prompts](https://github.com/EMRahman/herdr-prompts)** — Keep recurring prompts in the sidebar; click to paste into the active pane for editing, or use Send to submit immediately.
+- **[Herdr Context Monitor](https://github.com/EMRahman/herdr-context-monitor)** — See how full the context window is for each supported agent session, beneath the Agents list or in a floating window.
+- **[Herdr Usage Monitor](https://github.com/EMRahman/herdr-usage-monitor)** — Track remaining allowance for each supported AI subscription in the sidebar, with limits, reset times and credits.
+- **[Herdr Usage Queue](https://github.com/EMRahman/herdr-usage-queue)** — Queue coding-agent jobs and use Usage Monitor's allowance data to launch approved jobs when a subscription has room.
 
 ### Where it started
 
-**[PiOrder](https://github.com/EMRahman/PiOrder)** (2016, hand-coded): a Raspberry Pi till, kitchen printer and online ordering system that ran my father's restaurant. It printed 12,738 orders and was featured in *The MagPi*, issue 57.
+- **[PiOrder](https://github.com/EMRahman/PiOrder)** *(2016, hand-coded)* — A Raspberry Pi till, kitchen printer and online ordering system that ran my father's restaurant. Printed 12,738 orders and featured in *The MagPi*, issue 57.
