@@ -19,6 +19,8 @@
 - **[11+ Vocab Vault](https://github.com/EMRahman/11PlusVocabVault)** — Vocabulary practice for 8–11 year olds. ([Open](https://emrahman.github.io/11PlusVocabVault/))
   - **[11+ Maths Vault](https://github.com/EMRahman/11PlusMathsVault)** — Verbal "Walk Mode" and written "Desk Mode" maths practice. ([Open](https://emrahman.github.io/11PlusMathsVault/))
 - **[The Small Agent Stack](https://github.com/EMRahman/SmallAgentStack)** — A modular alternative to an all-in-one agent setup. ([Read the guide](https://emrahman.github.io/SmallAgentStack/))
+- **[CyberQueue](https://github.com/EMRahman/cyberqueue)** — Digital queue for school fairs and community events: guests scan a QR code, take a numbered ticket and watch the line live. ([Live demo](https://cyberqueue.ehsanr-web.workers.dev))
+  - **[QR Slip](https://github.com/EMRahman/qr-slip)** — Free, client-side QR code generator with fullscreen scan mode and print layouts for posters, flyers and slips. ([Open](https://emrahman.github.io/qr-slip/))
 
 ### Beta testing 🧪
 
