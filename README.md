@@ -12,6 +12,8 @@
 4. **[Side Quest](https://github.com/EMRahman/Games)**: a pocket arcade of twelve dependency-free browser games. [Play it](https://emrahman.github.io/Games/). Companion: [Team Side Quests](https://github.com/EMRahman/GameRooms) to play friends online with no accounts.
 5. **[11+ Vocab Vault](https://github.com/EMRahman/11PlusVocabVault)**: vocabulary practice for 8–11 year olds. Companion: [11+ Maths Vault](https://github.com/EMRahman/11PlusMathsVault).
 6. **[The Small Agent Stack](https://github.com/EMRahman/SmallAgentStack)**: a modular alternative to an all-in-one agent setup.
+7. **[CyberQueue](https://github.com/EMRahman/cyberqueue)**: a digital queue for school fairs and community events. Guests scan a QR code, take a numbered ticket and watch the line advance on their phone. [Live demo](https://cyberqueue.ehsanr-web.workers.dev).
+8. **[QR Slip](https://github.com/EMRahman/qr-slip)**: a free, client-side QR code generator with fullscreen scan mode and print layouts for posters, flyers and cuttable slips. [Open it](https://emrahman.github.io/qr-slip/).
 
 ### Beta testing 🧪
 
