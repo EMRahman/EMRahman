@@ -22,6 +22,10 @@
 - **[CyberQueue](https://github.com/EMRahman/cyberqueue)** — Digital queue for school fairs and community events: guests scan a QR code, take a numbered ticket and watch the line live. ([Live demo](https://cyberqueue.ehsanr-web.workers.dev))
   - **[QR Slip](https://github.com/EMRahman/qr-slip)** — Free, client-side QR code generator with fullscreen scan mode and print layouts for posters, flyers and slips. ([Open](https://emrahman.github.io/qr-slip/))
 
+### Robotics
+
+- **[pi-top rover](https://github.com/EMRahman/pi-top-rover)** — Drive a pi-top [4] robot from a phone or tablet, with live video, obstacle detection, face recognition and spoken greetings. Includes a simulator, so you can try it without a robot.
+
 ### Beta testing 🧪
 
 - **[DeuceLeague](https://github.com/EMRahman/DeuceLeague)** — Open-source club tennis league software. Migrated to Cloudflare (one Worker and one D1 database per club, replacing a Docker and Postgres VPS), tested across six 150-member club simulations, and now in beta. ([For coaches](https://emrahman.github.io/DeuceLeague/for-coaches.html))
