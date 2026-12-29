@@ -130,8 +130,8 @@
   .grid .card-content { flex: 1; padding: 24px; display: flex; flex-direction: column; }
   .project-preview { width: 100%; border-bottom: 1px solid var(--line); }
   @media (min-width: 680px) {
-    #web .card:last-child:nth-child(odd), #herdr .card:last-child:nth-child(odd) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
-    #web .card:last-child:nth-child(odd) .project-preview, #herdr .card:last-child:nth-child(odd) .project-preview { border: 0; }
+    #static .card:last-child:nth-child(odd), #herdr .card:last-child:nth-child(odd) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+    #static .card:last-child:nth-child(odd) .project-preview, #herdr .card:last-child:nth-child(odd) .project-preview { border: 0; }
   }
   .grid .card h3 { font-size: 22px; }
   .grid .card .card-links { margin-top: auto; }
@@ -265,11 +265,11 @@
   </div>
 
   <div class="section-head">
-    <h2>Also worth a look</h2>
-    <p>Live on the web — no install, no account</p>
+    <h2>Cloudflare web apps</h2>
+    <p>Live backends on Cloudflare Workers — no install, no account</p>
   </div>
 
-  <div class="grid" id="web">
+  <div class="grid" id="cloudflare">
 
     <article class="card">
       <img class="project-preview" src="assets/farboard.webp" width="1350" height="1054" loading="lazy"
@@ -299,19 +299,6 @@
                 text box, with a safety code and secrets that vanish a minute after opening.
               </p>
             </li>
-            <li>
-              <div class="related-head">
-                <span class="related-name">ChessTracker</span>
-                <span class="related-links">
-                  <a href="https://emrahman.github.io/ChessTracker/">Open ↗</a>
-                  <a href="https://github.com/EMRahman/ChessTracker">Source ↗</a>
-                </span>
-              </div>
-              <p class="related-desc">
-                Mirrors a game played with real pieces on a real table — legal moves, notation and
-                material count, no engine.
-              </p>
-            </li>
           </ul>
         </div>
         <ul class="tags"><li>JavaScript</li><li>Cloudflare Workers</li><li>E2E encryption</li></ul>
@@ -323,30 +310,85 @@
     </article>
 
     <article class="card">
+      <img class="project-preview" src="assets/team-side-quests.jpg" width="1344" height="750" loading="lazy"
+           alt="Friends around the world playing together on phones, tablets and laptops">
+      <div class="card-content">
+        <div class="rank">04</div>
+        <h3>Team Side Quests</h3>
+        <p class="tagline">Multiplayer games with friends, no accounts.</p>
+        <p class="desc">
+          Pick a game, create a room and invite friends with a code, link or QR code. Each of you
+          plays on your own phone, tablet or computer, and every room has its own chat.
+        </p>
+        <ul class="tags"><li>Cloudflare Workers</li><li>Durable Objects</li></ul>
+        <div class="card-links">
+          <a href="https://gamerooms.ehsanr-web.workers.dev/">Play ↗</a>
+          <a href="https://github.com/EMRahman/GameRooms">Source ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img class="project-preview" src="assets/cyberqueue.svg" width="1200" height="400" loading="lazy"
+           alt="CyberQueue: Skip the line. Keep your spot.">
+      <div class="card-content">
+        <div class="rank">05</div>
+        <h3>CyberQueue</h3>
+        <p class="tagline">Skip the line. Keep your spot.</p>
+        <p class="desc">
+          A digital queue for school fairs and community events. Hosts share a QR code, guests take
+          a numbered ticket and watch the line advance live on their phone. No accounts needed.
+        </p>
+        <p class="companion">
+          Companion: <a href="https://emrahman.github.io/qr-slip/">QR Slip</a> — prints the guest QR code.
+        </p>
+        <ul class="tags"><li>Cloudflare Workers</li><li>Durable Objects</li><li>WebSockets</li></ul>
+        <div class="card-links">
+          <a href="https://cyberqueue.ehsanr-web.workers.dev">Live demo ↗</a>
+          <a href="https://github.com/EMRahman/cyberqueue">Source ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img class="project-preview" src="assets/quick-chat.jpg" width="1344" height="672" loading="lazy"
+           alt="QuickChat: two phones showing a coffee-order chat, one with it summarised as four drinks">
+      <div class="card-content">
+        <div class="rank">06</div>
+        <h3>QuickChat</h3>
+        <p class="tagline">Open a room. Share the link. Tap once for the summary.</p>
+        <p class="desc">
+          A temporary group chat for things like coffee orders. The person who opens a room can ask
+          for an AI summary that everyone sees. No accounts, and rooms are deleted after 24 hours.
+        </p>
+        <ul class="tags"><li>Cloudflare Workers</li><li>Durable Objects</li><li>Workers AI</li></ul>
+        <div class="card-links">
+          <a href="https://quick-chat.ehsanr-web.workers.dev">Try it ↗</a>
+          <a href="https://github.com/EMRahman/quick-chat">Source ↗</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="section-head">
+    <h2>Static web apps and sites</h2>
+    <p>No Cloudflare backend — static pages that run in your browser</p>
+  </div>
+
+  <div class="grid" id="static">
+
+    <article class="card">
       <img class="project-preview" src="assets/sidequest.webp" width="1350" height="1013" loading="lazy"
            alt="Side Quest’s arcade with quick-launch buttons and previews of Northstar and Driftbelt">
       <div class="card-content">
-        <div class="rank">04</div>
+        <div class="rank">07</div>
         <h3>Side Quest</h3>
         <p class="tagline">A pocket arcade of twelve dependency-free browser games.</p>
         <p class="desc">
           Each game is a single, self-contained HTML file for desktop, iPhone and iPad, with mouse,
           keyboard or touch support — no installs, accounts, build step or dependencies.
         </p>
-        <div class="related">
-          <div class="related-label">Related</div>
-          <ul class="related-list">
-            <li>
-              <div class="related-head">
-                <span class="related-name">Team Side Quests</span>
-                <span class="related-links">
-                  <a href="https://github.com/EMRahman/GameRooms">Source ↗</a>
-                </span>
-              </div>
-              <p class="related-desc">Play friends online with no accounts.</p>
-            </li>
-          </ul>
-        </div>
         <p class="lineup">
           <span class="lineup-label">The line-up:</span>
           <a href="https://emrahman.github.io/Games/northstar.html">Northstar</a>,
@@ -374,7 +416,7 @@
       <img class="project-preview" src="assets/vocabvault.webp" width="1350" height="1020" loading="lazy"
            alt="The word card for “Luminous” with its definition, example sentence, synonyms and antonyms">
       <div class="card-content">
-        <div class="rank">05</div>
+        <div class="rank">08</div>
         <h3>11+ Vocab Vault</h3>
         <p class="tagline">Vocabulary practice for 8–11 year olds.</p>
         <p class="desc">
@@ -411,7 +453,7 @@
       <img class="project-preview" src="assets/small-agent-stack.webp" width="1636" height="1256" loading="lazy"
            alt="Pi at the centre of the stack, with web access, scheduled tasks, chat and local session history">
       <div class="card-content">
-        <div class="rank">06</div>
+        <div class="rank">09</div>
         <h3>The Small Agent Stack</h3>
         <p class="tagline">A modular alternative to an all-in-one agent setup.</p>
         <p class="desc">
@@ -428,32 +470,10 @@
     </article>
 
     <article class="card">
-      <img class="project-preview" src="assets/cyberqueue.svg" width="1200" height="400" loading="lazy"
-           alt="CyberQueue: Skip the line. Keep your spot.">
-      <div class="card-content">
-        <div class="rank">07</div>
-        <h3>CyberQueue</h3>
-        <p class="tagline">Skip the line. Keep your spot.</p>
-        <p class="desc">
-          A digital queue for school fairs and community events. Hosts share a QR code, guests take
-          a numbered ticket and watch the line advance live on their phone. No accounts needed.
-        </p>
-        <p class="companion">
-          Companion: <a href="https://emrahman.github.io/qr-slip/">QR Slip</a> — prints the guest QR code.
-        </p>
-        <ul class="tags"><li>Cloudflare Workers</li><li>Durable Objects</li><li>WebSockets</li></ul>
-        <div class="card-links">
-          <a href="https://cyberqueue.ehsanr-web.workers.dev">Live demo ↗</a>
-          <a href="https://github.com/EMRahman/cyberqueue">Source ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
       <img class="project-preview" src="assets/qr-slip.jpg" width="1344" height="756" loading="lazy"
            alt="QR Slip: free QR code generator and print studio">
       <div class="card-content">
-        <div class="rank">08</div>
+        <div class="rank">10</div>
         <h3>QR Slip</h3>
         <p class="tagline">Free QR code generator and print studio.</p>
         <p class="desc">
@@ -470,20 +490,20 @@
     </article>
 
     <article class="card">
-      <img class="project-preview" src="assets/quick-chat.jpg" width="1344" height="672" loading="lazy"
-           alt="QuickChat: two phones showing a coffee-order chat, one with it summarised as four drinks">
+      <img class="project-preview" src="assets/chesstracker.svg" width="1280" height="624" loading="lazy"
+           alt="A chess board with a knight selected and its legal moves marked">
       <div class="card-content">
-        <div class="rank">09</div>
-        <h3>QuickChat</h3>
-        <p class="tagline">Open a room. Share the link. Tap once for the summary.</p>
+        <div class="rank">11</div>
+        <h3>ChessTracker</h3>
+        <p class="tagline">Follows the game on your real board.</p>
         <p class="desc">
-          A temporary group chat for things like coffee orders. The person who opens a room can ask
-          for an AI summary that everyone sees. No accounts, and rooms are deleted after 24 hours.
+          Mirrors a game played with real pieces on a real table — legal moves, notation and
+          material count, no engine.
         </p>
-        <ul class="tags"><li>Cloudflare Workers</li><li>Durable Objects</li><li>Workers AI</li></ul>
+        <ul class="tags"><li>JavaScript</li><li>Runs in the browser</li></ul>
         <div class="card-links">
-          <a href="https://quick-chat.ehsanr-web.workers.dev">Try it ↗</a>
-          <a href="https://github.com/EMRahman/quick-chat">Source ↗</a>
+          <a href="https://emrahman.github.io/ChessTracker/">Open app ↗</a>
+          <a href="https://github.com/EMRahman/ChessTracker">Source ↗</a>
         </div>
       </div>
     </article>
@@ -520,7 +540,7 @@
 
   <div class="section-head">
     <h2>Beta testing</h2>
-    <p>Working software, still being tested</p>
+    <p>Built on Cloudflare, still being tested</p>
   </div>
 
   <div class="featured">
