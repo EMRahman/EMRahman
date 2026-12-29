@@ -21,6 +21,7 @@
 - **[The Small Agent Stack](https://github.com/EMRahman/SmallAgentStack)** — A modular alternative to an all-in-one agent setup. ([Read the guide](https://emrahman.github.io/SmallAgentStack/))
 - **[CyberQueue](https://github.com/EMRahman/cyberqueue)** — Digital queue for school fairs and community events: guests scan a QR code, take a numbered ticket and watch the line live. ([Live demo](https://cyberqueue.ehsanr-web.workers.dev))
   - **[QR Slip](https://github.com/EMRahman/qr-slip)** — Free, client-side QR code generator with fullscreen scan mode and print layouts for posters, flyers and slips. ([Open](https://emrahman.github.io/qr-slip/))
+- **[QuickChat](https://github.com/EMRahman/quick-chat)** — Temporary group chat for things like coffee orders: share a link, chat and tap for an AI summary. No sign-up; rooms are deleted after 24 hours. ([Try it](https://quick-chat.ehsanr-web.workers.dev))
 
 ### Robotics
 
@@ -29,6 +30,7 @@
 ### Beta testing 🧪
 
 - **[DeuceLeague](https://github.com/EMRahman/DeuceLeague)** — Open-source club tennis league software. Migrated to Cloudflare (one Worker and one D1 database per club, replacing a Docker and Postgres VPS), tested across six 150-member club simulations, and now in beta. ([For coaches](https://emrahman.github.io/DeuceLeague/for-coaches.html))
+- **[Table Bookings](https://github.com/EMRahman/table-bookings)** — Table bookings for restaurants, bars and cafés: guests pick a table on a live floor plan, and the form embeds in the venue's own website. Runs on Cloudflare's free plan. ([Live demo](https://table-bookings.ehsanr-web.workers.dev))
 
 ### Herdr desktop mods
 
