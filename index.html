@@ -130,8 +130,8 @@
   .grid .card-content { flex: 1; padding: 24px; display: flex; flex-direction: column; }
   .project-preview { width: 100%; border-bottom: 1px solid var(--line); }
   @media (min-width: 680px) {
-    #herdr .card:last-child:nth-child(odd) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
-    #herdr .card:last-child:nth-child(odd) .project-preview { border: 0; }
+    #web .card:last-child:nth-child(odd), #herdr .card:last-child:nth-child(odd) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+    #web .card:last-child:nth-child(odd) .project-preview, #herdr .card:last-child:nth-child(odd) .project-preview { border: 0; }
   }
   .grid .card h3 { font-size: 22px; }
   .grid .card .card-links { margin-top: auto; }
@@ -269,7 +269,7 @@
     <p>Live on the web — no install, no account</p>
   </div>
 
-  <div class="grid">
+  <div class="grid" id="web">
 
     <article class="card">
       <img class="project-preview" src="assets/farboard.webp" width="1350" height="1054" loading="lazy"
@@ -469,6 +469,25 @@
       </div>
     </article>
 
+    <article class="card">
+      <img class="project-preview" src="assets/quick-chat.jpg" width="1344" height="672" loading="lazy"
+           alt="QuickChat: two phones showing a coffee-order chat, one with it summarised as four drinks">
+      <div class="card-content">
+        <div class="rank">09</div>
+        <h3>QuickChat</h3>
+        <p class="tagline">Open a room. Share the link. Tap once for the summary.</p>
+        <p class="desc">
+          A temporary group chat for things like coffee orders. The person who opens a room can ask
+          for an AI summary that everyone sees. No accounts, and rooms are deleted after 24 hours.
+        </p>
+        <ul class="tags"><li>Cloudflare Workers</li><li>Durable Objects</li><li>Workers AI</li></ul>
+        <div class="card-links">
+          <a href="https://quick-chat.ehsanr-web.workers.dev">Try it ↗</a>
+          <a href="https://github.com/EMRahman/quick-chat">Source ↗</a>
+        </div>
+      </div>
+    </article>
+
   </div>
 
   <div class="section-head">
@@ -501,8 +520,10 @@
 
   <div class="section-head">
     <h2>Beta testing</h2>
-    <p>Cloudflare migration complete · six club simulations run</p>
+    <p>Working software, still being tested</p>
   </div>
+
+  <div class="featured">
 
   <article class="card feature wip">
     <div class="body">
@@ -530,6 +551,33 @@
            alt="DeuceLeague player website showing the latest player view">
     </div>
   </article>
+
+  <article class="card feature flip wip">
+    <div class="body">
+      <h3>Table Bookings <span class="badge wip">Beta testing</span></h3>
+      <p class="tagline">Table bookings for restaurants, bars and cafés.</p>
+      <p class="status">
+        <b>Right now:</b> in beta testing, with a live demo that is wiped each night. Card payments,
+        texts and emails are still stand-ins in the demo.
+      </p>
+      <p class="desc">
+        Guests pick a time, see which tables are free on a live floor plan and book without an
+        account. Staff get today’s list, walk-ins and table moves. Runs on Cloudflare’s free plan
+        and embeds in the venue’s own website.
+      </p>
+      <ul class="tags"><li>TypeScript</li><li>Cloudflare Workers</li><li>D1</li></ul>
+      <div class="card-links">
+        <a href="https://table-bookings.ehsanr-web.workers.dev">Live demo ↗</a>
+        <a href="https://github.com/EMRahman/table-bookings">Source ↗</a>
+      </div>
+    </div>
+    <div class="shot">
+      <img src="assets/table-bookings.jpg" width="1344" height="997" loading="lazy"
+           alt="A guest picks a table on a phone, and staff see the booking and floor plan on a tablet">
+    </div>
+  </article>
+
+  </div>
 
   <section id="herdr" aria-labelledby="herdr-heading">
     <div class="section-head">
