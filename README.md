@@ -4,7 +4,7 @@
 
 **→ [See the project showcase](https://emrahman.github.io/EMRahman/)**
 
-### Featured
+### iOS/Apple Watch apps
 
 - **[DeuceMate](https://github.com/EMRahman/DeuceMate)** — Score tennis on your wrist, log how each point ended to feed an AI coach in ChatGPT, Claude or Gemini, and track trends on iPhone. ([App Store](https://apps.apple.com/app/id6757105622))
 - **[Somnus](https://github.com/EMRahman/Somnus)** — Sleep debt, made visible. Native iOS app built on Apple Watch sleep data. ([App Store](https://apps.apple.com/app/id6812648966))
@@ -14,14 +14,14 @@
 Apps with a live backend on Cloudflare Workers.
 
 - **[Farboard](https://github.com/EMRahman/Farboard)** — End-to-end encrypted chess with a friend, near or far. ([Play](https://farboard.ehsanr-web.workers.dev/))
-  - **[Farpad](https://github.com/EMRahman/Farpad)** — Private, temporary pad for two with E2E encrypted chat, sketching and shared text. ([Open](https://farpad.ehsanr-web.workers.dev/))
+- **[Farpad](https://github.com/EMRahman/Farpad)** — Private, temporary pad for two with E2E encrypted chat, sketching and shared text. ([Open](https://farpad.ehsanr-web.workers.dev/))
 - **[Team Side Quests](https://github.com/EMRahman/GameRooms)** — Play friends online with no accounts, including games from Side Quest. ([Play](https://gamerooms.ehsanr-web.workers.dev/))
 - **[CyberQueue](https://github.com/EMRahman/cyberqueue)** — Digital queue for school fairs and community events: guests scan a QR code, take a numbered ticket and watch the line live. ([Live demo](https://cyberqueue.ehsanr-web.workers.dev))
 - **[QuickChat](https://github.com/EMRahman/quick-chat)** — Temporary group chat for things like coffee orders: share a link, chat and tap for an AI summary. No sign-up; rooms are deleted after 24 hours. ([Try it](https://quick-chat.ehsanr-web.workers.dev))
 
 ### Static web apps and sites
 
-No Cloudflare backend: these are static pages that run in your browser.
+Simple pages that run in your browser.
 
 - **[Side Quest](https://github.com/EMRahman/Games)** — Pocket arcade of twelve dependency-free browser games. ([Play](https://emrahman.github.io/Games/))
 - **[11+ Vocab Vault](https://github.com/EMRahman/11PlusVocabVault)** — Vocabulary practice for 8–11 year olds. ([Open](https://emrahman.github.io/11PlusVocabVault/))
